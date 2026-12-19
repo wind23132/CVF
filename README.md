@@ -1,2 +1,2 @@
 # CVF
-The code is being organized
+The code is being organized.
